@@ -97,7 +97,7 @@ To get started with **VocoDine**, follow these steps:
 ### 1. Clone the repository
 
    ```bash
-   git clone https://github.com/sandeepmukku12/vocodine.git
+   git clone https://github.com/Mitultopiya/Vocodine.git
    cd vocodine
    ```
 
@@ -291,19 +291,3 @@ This project demonstrates my ability to:
 
 - 🍱 **Live Menu Integration**  
   Connecting to the restaurant's POS system to check dish availability during the voice call.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**. See the LICENSE file for more info.
-
----
-
-## ❤️ Built With Love
-
-**VocoDine** was built with ❤️ by **Sandeep Mukku**  
-
-Thank you for checking out the project! 🙌
-
----
